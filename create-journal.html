@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Create Journal</h1>
+
+    <form action="/api/v1/journals" method="post">
+            <label for="main-title">Journal Title</label>
+            <input id="main-title" type="text" name="title" placeholder="Enter title" minlength="3" required>
+
+            <br>
+
+            <label for="journal-category">Journal Category</label>
+            <select name="category" id="journal-category" required>
+                <option value="task">Task</option>
+                <option value="note">Note</option>
+                <option value="idea">Idea</option>
+            </select>
+
+            <br>
+
+            <label for="journal-entry">Journal Entry</label>
+            <br>
+            <textarea name="entry" id="journal-entry" rows="5" cols="30" minlength="3" required></textarea>        
+
+            <br>
+
+            <input type="checkbox" name="pineapple" id="topping-1" >
+            <label for="topping-1">Pineapple</label>
+
+            <input type="checkbox" name="corn" id="topping-2" >
+            <label for="topping-2">Corn</label>
+
+            <input type="checkbox" name="olives" id="topping-3">
+            <label for="topping-3">Olives</label>
+
+            <br>
+
+            <input type="radio" name="size" id="small" value="s" required>
+            <label for="small">Small</label>
+
+            <input type="radio" name="size" id="medium" value="m" required>
+            <label for="medium">Medium</label>
+
+            <input type="radio" name="size" id="large" value="l" required>
+            <label for="large">Large</label>
+
+            <br>
+
+            <label for="user-email"></label>
+            <input type="email" name="email" id="user-email" placeholder="Enter email" required>
+
+            <br>
+
+            <label for="user-password"></label>
+            <input type="password" name="password" id="user-password" placeholder="Enter password" required>
+    
+            <br>
+
+            <button type="submit">Submit</button>
+
+    </form>
+    <!-- add form elements here -->
+</body>
+</html>
